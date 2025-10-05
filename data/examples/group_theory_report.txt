@@ -1,0 +1,80 @@
+GROUP THEORY ANALYSIS REPORT
+======================================================================
+
+COHOMOLOGY REPORT
+----------------------------------------------------------------------
+SHEAF COHOMOLOGY ANALYSIS
+============================================================
+
+Graph: 15 nodes, 15 edges
+
+Betti Numbers:
+  beta^0 (global sections): 0
+  beta^1 (obstructions):    15
+
+Global Consistency: NO
+  No global sections exist - there are semantic conflicts
+  preventing a consistent interpretation across the graph.
+
+Semantic Obstructions Detected: 15
+  Total obstruction magnitude: 7.550
+
+Top Obstructions:
+  1. Magnitude: 1.161, Severity: critical
+     Edge: AddGroup -> VectorSpace
+
+  2. Magnitude: 1.140, Severity: critical
+     Edge: AddGroup -> Ring
+
+  3. Magnitude: 0.650, Severity: high
+     Edge: Group -> NatMonoid
+
+  4. Magnitude: 0.647, Severity: high
+     Edge: Field -> LinearMap
+     Concept mismatch: ring
+
+  5. Magnitude: 0.639, Severity: high
+     Edge: Field -> InnerProductSpace
+     Concept mismatch: ring
+
+============================================================
+
+REFACTORING PLAN
+----------------------------------------------------------------------
+REFACTORING PLAN
+============================================================
+
+Conceptual Debt Score: 0.63
+Total Conflicts: 15
+
+Status: HIGH DEBT
+Significant refactoring recommended to improve maintainability.
+
+Recommended Actions (by priority):
+
+1. ABSTRACTION_LEAK (severity: 0.58)
+   Affected: VectorSpace, AddGroup
+   Issue: Abstraction leak detected at 'AddGroup' -> 'VectorSpace': semantic information is not properly prese...
+   Fix: Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a ...
+
+2. ABSTRACTION_LEAK (severity: 0.57)
+   Affected: AddGroup, Ring
+   Issue: Abstraction leak detected at 'AddGroup' -> 'Ring': semantic information is not properly preserved ac...
+   Fix: Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a ...
+
+3. ABSTRACTION_LEAK (severity: 0.32)
+   Affected: NatMonoid, Group
+   Issue: Abstraction leak detected at 'Group' -> 'NatMonoid': semantic information is not properly preserved ...
+   Fix: Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a ...
+
+4. ABSTRACTION_LEAK (severity: 0.32)
+   Affected: LinearMap, Field
+   Issue: Abstraction leak detected at 'Field' -> 'LinearMap': semantic information is not properly preserved ...
+   Fix: Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a ...
+
+5. ABSTRACTION_LEAK (severity: 0.32)
+   Affected: InnerProductSpace, Field
+   Issue: Abstraction leak detected at 'Field' -> 'InnerProductSpace': semantic information is not properly pr...
+   Fix: Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a ...
+
+============================================================

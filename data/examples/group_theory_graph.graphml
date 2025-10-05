@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d3" for="node" attr.name="type_sig" attr.type="string"/>
+<key id="d2" for="node" attr.name="line" attr.type="long"/>
+<key id="d1" for="node" attr.name="file" attr.type="string"/>
+<key id="d0" for="node" attr.name="kind" attr.type="string"/>
+<graph edgedefault="directed"><node id="Group">
+  <data key="d0">class</data>
+  <data key="d1">C:\Users\cryst\c4-trema\data\examples\group_theory.lean</data>
+  <data key="d2">13</data>
+  <data key="d3">class Group (G : Type) where</data>
+</node>
+<node id="AddGroup">
+  <data key="d0">class</data>
+  <data key="d1">C:\Users\cryst\c4-trema\data\examples\group_theory.lean</data>
+  <data key="d2">23</data>
+  <data key="d3">class AddGroup (G : Type) where</data>
+</node>
+<node id="IntGroup">
+  <data key="d0">def</data>
+  <data key="d1">C:\Users\cryst\c4-trema\data\examples\group_theory.lean</data>
+  <data key="d2">34</data>
+  <data key="d3">def IntGroup : Group Int where</data>
+</node>
+<node id="Subgroup">
+  <data key="d0">class</data>
+  <data key="d1">C:\Users\cryst\c4-trema\data\examples\group_theory.lean</data>
+  <data key="d2">44</data>
+  <data key="d3">class Subgroup (G : Type) [Group G] (H : Set G) where</data>
+</node>
+<node id="GroupHom">
+  <data key="d0">structure</data>
+  <data key="d1">C:\Users\cryst\c4-trema\data\examples\group_theory.lean</data>
+  <data key="d2">50</data>
+  <data key="d3">structure GroupHom (G H : Type) [Group G] [Group H] where</data>
+</node>
+<node id="AbelianGroup">
+  <data key="d0">class</data>
+  <data key="d1">C:\Users\cryst\c4-trema\data\examples\group_theory.lean</data>
+  <data key="d2">56</data>
+  <data key="d3">class AbelianGroup (G : Type) extends Group G where</data>
+</node>
+<node id="NatMonoid">
+  <data key="d0">def</data>
+  <data key="d1">C:\Users\cryst\c4-trema\data\examples\group_theory.lean</data>
+  <data key="d2">60</data>
+  <data key="d3">def NatMonoid : Group Nat where  -- CONFLICT: Nat is not a group (no inverses)</data>
+</node>
+<node id="QuotientGroup">
+  <data key="d0">def</data>
+  <data key="d1">C:\Users\cryst\c4-trema\data\examples\group_theory.lean</data>
+  <data key="d2">70</data>
+  <data key="d3">def QuotientGroup (G : Type) [Group G] (H : Subgroup G) : Type :=</data>
+</node>
+<node id="CyclicGroup">
+  <data key="d0">structure</data>
+  <data key="d1">C:\Users\cryst\c4-trema\data\examples\group_theory.lean</data>
+  <data key="d2">75</data>
+  <data key="d3">structure CyclicGroup (G : Type) [Group G] where</data>
+</node>
+<node id="FreeGroup">
+  <data key="d0">inductive</data>
+  <data key="d1">C:\Users\cryst\c4-trema\data\examples\group_theory.lean</data>
+  <data key="d2">81</data>
+  <data key="d3">inductive FreeGroup (α : Type) : Type</data>
+</node>
+<node id="Ring">
+  <data key="d0">class</data>
+  <data key="d1">C:\Users\cryst\c4-trema\data\examples\group_theory.lean</data>
+  <data key="d2">88</data>
+  <data key="d3">class Ring (R : Type) extends AddGroup R where</data>
+</node>
+<node id="Field">
+  <data key="d0">class</data>
+  <data key="d1">C:\Users\cryst\c4-trema\data\examples\group_theory.lean</data>
+  <data key="d2">99</data>
+  <data key="d3">class Field (F : Type) extends Ring F where</data>
+</node>
+<node id="VectorSpace">
+  <data key="d0">class</data>
+  <data key="d1">C:\Users\cryst\c4-trema\data\examples\group_theory.lean</data>
+  <data key="d2">106</data>
+  <data key="d3">class VectorSpace (V : Type) (F : Type) [Field F] extends AddGroup V where</data>
+</node>
+<node id="LinearMap">
+  <data key="d0">structure</data>
+  <data key="d1">C:\Users\cryst\c4-trema\data\examples\group_theory.lean</data>
+  <data key="d2">113</data>
+  <data key="d3">structure LinearMap (V W : Type) (F : Type) [Field F]</data>
+</node>
+<node id="InnerProductSpace">
+  <data key="d0">class</data>
+  <data key="d1">C:\Users\cryst\c4-trema\data\examples\group_theory.lean</data>
+  <data key="d2">121</data>
+  <data key="d3">class InnerProductSpace (V : Type) (F : Type) [Field F] extends VectorSpace V F where</data>
+</node>
+<edge source="Group" target="IntGroup"/>
+<edge source="Group" target="Subgroup"/>
+<edge source="Group" target="GroupHom"/>
+<edge source="Group" target="AbelianGroup"/>
+<edge source="Group" target="NatMonoid"/>
+<edge source="Group" target="QuotientGroup"/>
+<edge source="Group" target="CyclicGroup"/>
+<edge source="AddGroup" target="Ring"/>
+<edge source="AddGroup" target="VectorSpace"/>
+<edge source="Subgroup" target="QuotientGroup"/>
+<edge source="Ring" target="Field"/>
+<edge source="Field" target="VectorSpace"/>
+<edge source="Field" target="LinearMap"/>
+<edge source="Field" target="InnerProductSpace"/>
+<edge source="VectorSpace" target="InnerProductSpace"/>
+</graph></graphml>

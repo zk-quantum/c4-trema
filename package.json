@@ -1,0 +1,21 @@
+{
+  "name": "c4-trema-visualizations",
+  "version": "1.0.0",
+  "description": "C^4-TReMA: Crystalline Cohomology for Code Comprehension & Topological Refinement of Mathlib Abstraction - Visualization Dashboard",
+  "author": "C^4-TReMA Project",
+  "license": "MIT",
+  "private": false,
+  "scripts": {
+    "dev": "python -m http.server 8000 --directory demo_output",
+    "build": "echo 'Static site - no build needed'"
+  },
+  "keywords": [
+    "lean4",
+    "mathlib",
+    "sheaf-cohomology",
+    "persistent-homology",
+    "code-analysis",
+    "visualization",
+    "formal-verification"
+  ]
+}

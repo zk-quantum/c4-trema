@@ -1,0 +1,175 @@
+{
+  "debt_score": 0.97,
+  "total_conflicts": 21,
+  "betti_1": 21,
+  "severity_distribution": {
+    "high": 0,
+    "medium": 17,
+    "low": 4
+  },
+  "conflict_types": {
+    "abstraction_leak": 21
+  },
+  "conflicts": [
+    {
+      "type": "abstraction_leak",
+      "severity": 0.6582163038981159,
+      "affected_nodes": [
+        "Nat",
+        "Nat.add_zero"
+      ],
+      "affected_edges": [
+        [
+          "Nat",
+          "Nat.add_zero"
+        ]
+      ],
+      "description": "Abstraction leak detected at 'Nat' -> 'Nat.add_zero': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+      "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+    },
+    {
+      "type": "abstraction_leak",
+      "severity": 0.6567402805895629,
+      "affected_nodes": [
+        "Nat.add",
+        "Nat"
+      ],
+      "affected_edges": [
+        [
+          "Nat",
+          "Nat.add"
+        ]
+      ],
+      "description": "Abstraction leak detected at 'Nat' -> 'Nat.add': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+      "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+    },
+    {
+      "type": "abstraction_leak",
+      "severity": 0.65487417651351,
+      "affected_nodes": [
+        "Nat.zero_add",
+        "Nat"
+      ],
+      "affected_edges": [
+        [
+          "Nat",
+          "Nat.zero_add"
+        ]
+      ],
+      "description": "Abstraction leak detected at 'Nat' -> 'Nat.zero_add': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+      "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+    },
+    {
+      "type": "abstraction_leak",
+      "severity": 0.6510660417527873,
+      "affected_nodes": [
+        "Nat.add_assoc",
+        "Nat"
+      ],
+      "affected_edges": [
+        [
+          "Nat",
+          "Nat.add_assoc"
+        ]
+      ],
+      "description": "Abstraction leak detected at 'Nat' -> 'Nat.add_assoc': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+      "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+    },
+    {
+      "type": "abstraction_leak",
+      "severity": 0.6509995095805275,
+      "affected_nodes": [
+        "Nat.add_group_like",
+        "Nat"
+      ],
+      "affected_edges": [
+        [
+          "Nat",
+          "Nat.add_group_like"
+        ]
+      ],
+      "description": "Abstraction leak detected at 'Nat' -> 'Nat.add_group_like': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+      "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+    },
+    {
+      "type": "abstraction_leak",
+      "severity": 0.6476146361496469,
+      "affected_nodes": [
+        "Nat.add_comm",
+        "Nat"
+      ],
+      "affected_edges": [
+        [
+          "Nat",
+          "Nat.add_comm"
+        ]
+      ],
+      "description": "Abstraction leak detected at 'Nat' -> 'Nat.add_comm': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+      "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+    },
+    {
+      "type": "abstraction_leak",
+      "severity": 0.6306574053487346,
+      "affected_nodes": [
+        "Nat.zero",
+        "Nat.add_zero"
+      ],
+      "affected_edges": [
+        [
+          "Nat.zero",
+          "Nat.add_zero"
+        ]
+      ],
+      "description": "Abstraction leak detected at 'Nat.zero' -> 'Nat.add_zero': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+      "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+    },
+    {
+      "type": "abstraction_leak",
+      "severity": 0.6300065586930959,
+      "affected_nodes": [
+        "Nat.zero",
+        "Nat"
+      ],
+      "affected_edges": [
+        [
+          "Nat",
+          "Nat.zero"
+        ]
+      ],
+      "description": "Abstraction leak detected at 'Nat' -> 'Nat.zero': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+      "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+    },
+    {
+      "type": "abstraction_leak",
+      "severity": 0.6271278931478476,
+      "affected_nodes": [
+        "Nat.succ",
+        "Nat"
+      ],
+      "affected_edges": [
+        [
+          "Nat",
+          "Nat.succ"
+        ]
+      ],
+      "description": "Abstraction leak detected at 'Nat' -> 'Nat.succ': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+      "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+    },
+    {
+      "type": "abstraction_leak",
+      "severity": 0.6263179247732414,
+      "affected_nodes": [
+        "Nat.zero",
+        "Nat.zero_add"
+      ],
+      "affected_edges": [
+        [
+          "Nat.zero",
+          "Nat.zero_add"
+        ]
+      ],
+      "description": "Abstraction leak detected at 'Nat.zero' -> 'Nat.zero_add': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+      "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+    }
+  ]
+}

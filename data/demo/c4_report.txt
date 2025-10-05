@@ -1,0 +1,78 @@
+C^4 ANALYSIS REPORT
+============================================================
+
+COHOMOLOGY REPORT
+------------------------------------------------------------
+SHEAF COHOMOLOGY ANALYSIS
+============================================================
+
+Graph: 10 nodes, 21 edges
+
+Betti Numbers:
+  beta^0 (global sections): 0
+  beta^1 (obstructions):    21
+
+Global Consistency: NO
+  No global sections exist - there are semantic conflicts
+  preventing a consistent interpretation across the graph.
+
+Semantic Obstructions Detected: 21
+  Total obstruction magnitude: 21.693
+
+Top Obstructions:
+  1. Magnitude: 1.316, Severity: critical
+     Edge: Nat -> Nat.add_zero
+
+  2. Magnitude: 1.313, Severity: critical
+     Edge: Nat -> Nat.add
+
+  3. Magnitude: 1.310, Severity: critical
+     Edge: Nat -> Nat.zero_add
+
+  4. Magnitude: 1.302, Severity: critical
+     Edge: Nat -> Nat.add_assoc
+
+  5. Magnitude: 1.302, Severity: critical
+     Edge: Nat -> Nat.add_group_like
+
+============================================================
+
+REFACTORING PLAN
+------------------------------------------------------------
+REFACTORING PLAN
+============================================================
+
+Conceptual Debt Score: 0.97
+Total Conflicts: 21
+
+Status: HIGH DEBT
+Significant refactoring recommended to improve maintainability.
+
+Recommended Actions (by priority):
+
+1. ABSTRACTION_LEAK (severity: 0.66)
+   Affected: Nat, Nat.add_zero
+   Issue: Abstraction leak detected at 'Nat' -> 'Nat.add_zero': semantic information is not properly preserved...
+   Fix: Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a ...
+
+2. ABSTRACTION_LEAK (severity: 0.66)
+   Affected: Nat.add, Nat
+   Issue: Abstraction leak detected at 'Nat' -> 'Nat.add': semantic information is not properly preserved acro...
+   Fix: Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a ...
+
+3. ABSTRACTION_LEAK (severity: 0.65)
+   Affected: Nat.zero_add, Nat
+   Issue: Abstraction leak detected at 'Nat' -> 'Nat.zero_add': semantic information is not properly preserved...
+   Fix: Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a ...
+
+4. ABSTRACTION_LEAK (severity: 0.65)
+   Affected: Nat.add_assoc, Nat
+   Issue: Abstraction leak detected at 'Nat' -> 'Nat.add_assoc': semantic information is not properly preserve...
+   Fix: Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a ...
+
+5. ABSTRACTION_LEAK (severity: 0.65)
+   Affected: Nat.add_group_like, Nat
+   Issue: Abstraction leak detected at 'Nat' -> 'Nat.add_group_like': semantic information is not properly pre...
+   Fix: Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a ...
+
+============================================================

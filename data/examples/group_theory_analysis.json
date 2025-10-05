@@ -1,0 +1,348 @@
+{
+  "file": "C:\\Users\\cryst\\c4-trema\\data\\examples\\group_theory.lean",
+  "definitions": 15,
+  "nodes": 15,
+  "edges": 15,
+  "betti_numbers": {
+    "beta_0": 0,
+    "beta_1": 15,
+    "total_obstruction": 7.5499614598674665
+  },
+  "conceptual_debt": {
+    "debt_score": 0.63,
+    "total_conflicts": 15,
+    "betti_1": 15,
+    "severity_distribution": {
+      "high": 0,
+      "medium": 9,
+      "low": 6
+    },
+    "conflict_types": {
+      "abstraction_leak": 15
+    },
+    "conflicts": [
+      {
+        "type": "abstraction_leak",
+        "severity": 0.5803931420649145,
+        "affected_nodes": [
+          "VectorSpace",
+          "AddGroup"
+        ],
+        "affected_edges": [
+          [
+            "AddGroup",
+            "VectorSpace"
+          ]
+        ],
+        "description": "Abstraction leak detected at 'AddGroup' -> 'VectorSpace': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+        "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+      },
+      {
+        "type": "abstraction_leak",
+        "severity": 0.5701629637482862,
+        "affected_nodes": [
+          "AddGroup",
+          "Ring"
+        ],
+        "affected_edges": [
+          [
+            "AddGroup",
+            "Ring"
+          ]
+        ],
+        "description": "Abstraction leak detected at 'AddGroup' -> 'Ring': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+        "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+      },
+      {
+        "type": "abstraction_leak",
+        "severity": 0.3247568855493737,
+        "affected_nodes": [
+          "NatMonoid",
+          "Group"
+        ],
+        "affected_edges": [
+          [
+            "Group",
+            "NatMonoid"
+          ]
+        ],
+        "description": "Abstraction leak detected at 'Group' -> 'NatMonoid': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+        "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+      },
+      {
+        "type": "abstraction_leak",
+        "severity": 0.32327735579071865,
+        "affected_nodes": [
+          "LinearMap",
+          "Field"
+        ],
+        "affected_edges": [
+          [
+            "Field",
+            "LinearMap"
+          ]
+        ],
+        "description": "Abstraction leak detected at 'Field' -> 'LinearMap': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+        "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+      },
+      {
+        "type": "abstraction_leak",
+        "severity": 0.31974300885398294,
+        "affected_nodes": [
+          "InnerProductSpace",
+          "Field"
+        ],
+        "affected_edges": [
+          [
+            "Field",
+            "InnerProductSpace"
+          ]
+        ],
+        "description": "Abstraction leak detected at 'Field' -> 'InnerProductSpace': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+        "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+      },
+      {
+        "type": "abstraction_leak",
+        "severity": 0.31827424218161415,
+        "affected_nodes": [
+          "VectorSpace",
+          "Field"
+        ],
+        "affected_edges": [
+          [
+            "Field",
+            "VectorSpace"
+          ]
+        ],
+        "description": "Abstraction leak detected at 'Field' -> 'VectorSpace': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+        "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+      },
+      {
+        "type": "abstraction_leak",
+        "severity": 0.31697425967992504,
+        "affected_nodes": [
+          "QuotientGroup",
+          "Subgroup"
+        ],
+        "affected_edges": [
+          [
+            "Subgroup",
+            "QuotientGroup"
+          ]
+        ],
+        "description": "Abstraction leak detected at 'Subgroup' -> 'QuotientGroup': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+        "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+      },
+      {
+        "type": "abstraction_leak",
+        "severity": 0.316122570087114,
+        "affected_nodes": [
+          "Group",
+          "Subgroup"
+        ],
+        "affected_edges": [
+          [
+            "Group",
+            "Subgroup"
+          ]
+        ],
+        "description": "Abstraction leak detected at 'Group' -> 'Subgroup': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+        "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+      },
+      {
+        "type": "abstraction_leak",
+        "severity": 0.31308736827636935,
+        "affected_nodes": [
+          "Field",
+          "Ring"
+        ],
+        "affected_edges": [
+          [
+            "Ring",
+            "Field"
+          ]
+        ],
+        "description": "Abstraction leak detected at 'Ring' -> 'Field': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+        "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+      },
+      {
+        "type": "abstraction_leak",
+        "severity": 0.07211491763782397,
+        "affected_nodes": [
+          "IntGroup",
+          "Group"
+        ],
+        "affected_edges": [
+          [
+            "Group",
+            "IntGroup"
+          ]
+        ],
+        "description": "Abstraction leak detected at 'Group' -> 'IntGroup': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+        "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+      }
+    ]
+  },
+  "top_conflicts": [
+    {
+      "type": "abstraction_leak",
+      "severity": 0.5803931420649145,
+      "affected_nodes": [
+        "VectorSpace",
+        "AddGroup"
+      ],
+      "affected_edges": [
+        [
+          "AddGroup",
+          "VectorSpace"
+        ]
+      ],
+      "description": "Abstraction leak detected at 'AddGroup' -> 'VectorSpace': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+      "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+    },
+    {
+      "type": "abstraction_leak",
+      "severity": 0.5701629637482862,
+      "affected_nodes": [
+        "AddGroup",
+        "Ring"
+      ],
+      "affected_edges": [
+        [
+          "AddGroup",
+          "Ring"
+        ]
+      ],
+      "description": "Abstraction leak detected at 'AddGroup' -> 'Ring': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+      "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+    },
+    {
+      "type": "abstraction_leak",
+      "severity": 0.3247568855493737,
+      "affected_nodes": [
+        "NatMonoid",
+        "Group"
+      ],
+      "affected_edges": [
+        [
+          "Group",
+          "NatMonoid"
+        ]
+      ],
+      "description": "Abstraction leak detected at 'Group' -> 'NatMonoid': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+      "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+    },
+    {
+      "type": "abstraction_leak",
+      "severity": 0.32327735579071865,
+      "affected_nodes": [
+        "LinearMap",
+        "Field"
+      ],
+      "affected_edges": [
+        [
+          "Field",
+          "LinearMap"
+        ]
+      ],
+      "description": "Abstraction leak detected at 'Field' -> 'LinearMap': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+      "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+    },
+    {
+      "type": "abstraction_leak",
+      "severity": 0.31974300885398294,
+      "affected_nodes": [
+        "InnerProductSpace",
+        "Field"
+      ],
+      "affected_edges": [
+        [
+          "Field",
+          "InnerProductSpace"
+        ]
+      ],
+      "description": "Abstraction leak detected at 'Field' -> 'InnerProductSpace': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+      "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+    },
+    {
+      "type": "abstraction_leak",
+      "severity": 0.31827424218161415,
+      "affected_nodes": [
+        "VectorSpace",
+        "Field"
+      ],
+      "affected_edges": [
+        [
+          "Field",
+          "VectorSpace"
+        ]
+      ],
+      "description": "Abstraction leak detected at 'Field' -> 'VectorSpace': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+      "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+    },
+    {
+      "type": "abstraction_leak",
+      "severity": 0.31697425967992504,
+      "affected_nodes": [
+        "QuotientGroup",
+        "Subgroup"
+      ],
+      "affected_edges": [
+        [
+          "Subgroup",
+          "QuotientGroup"
+        ]
+      ],
+      "description": "Abstraction leak detected at 'Subgroup' -> 'QuotientGroup': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+      "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+    },
+    {
+      "type": "abstraction_leak",
+      "severity": 0.316122570087114,
+      "affected_nodes": [
+        "Group",
+        "Subgroup"
+      ],
+      "affected_edges": [
+        [
+          "Group",
+          "Subgroup"
+        ]
+      ],
+      "description": "Abstraction leak detected at 'Group' -> 'Subgroup': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+      "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+    },
+    {
+      "type": "abstraction_leak",
+      "severity": 0.31308736827636935,
+      "affected_nodes": [
+        "Field",
+        "Ring"
+      ],
+      "affected_edges": [
+        [
+          "Ring",
+          "Field"
+        ]
+      ],
+      "description": "Abstraction leak detected at 'Ring' -> 'Field': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+      "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+    },
+    {
+      "type": "abstraction_leak",
+      "severity": 0.07211491763782397,
+      "affected_nodes": [
+        "IntGroup",
+        "Group"
+      ],
+      "affected_edges": [
+        [
+          "Group",
+          "IntGroup"
+        ]
+      ],
+      "description": "Abstraction leak detected at 'Group' -> 'IntGroup': semantic information is not properly preserved across this dependency. Consider introducing an intermediate abstraction.",
+      "suggested_fix": "Introduce an abstraction layer that explicitly handles the semantic transformation. This could be a type class, interface, or intermediate definition that bridges the conceptual gap."
+    }
+  ]
+}

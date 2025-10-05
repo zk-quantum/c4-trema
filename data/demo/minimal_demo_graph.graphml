@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d3" for="node" attr.name="type_sig" attr.type="string" />
+  <key id="d2" for="node" attr.name="line" attr.type="long" />
+  <key id="d1" for="node" attr.name="file" attr.type="string" />
+  <key id="d0" for="node" attr.name="kind" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="Nat">
+      <data key="d0">inductive</data>
+      <data key="d1">demo.lean</data>
+      <data key="d2">1</data>
+      <data key="d3">inductive Nat</data>
+    </node>
+    <node id="Prop">
+      <data key="d0">axiom</data>
+      <data key="d1">demo.lean</data>
+      <data key="d2">2</data>
+      <data key="d3">axiom Prop</data>
+    </node>
+    <node id="Nat.zero">
+      <data key="d0">def</data>
+      <data key="d1">demo.lean</data>
+      <data key="d2">5</data>
+      <data key="d3">def Nat.zero : Nat</data>
+    </node>
+    <node id="Nat.succ">
+      <data key="d0">def</data>
+      <data key="d1">demo.lean</data>
+      <data key="d2">6</data>
+      <data key="d3">def Nat.succ : Nat -&gt; Nat</data>
+    </node>
+    <node id="Nat.add">
+      <data key="d0">def</data>
+      <data key="d1">demo.lean</data>
+      <data key="d2">10</data>
+      <data key="d3">def Nat.add : Nat -&gt; Nat -&gt; Nat</data>
+    </node>
+    <node id="Nat.add_zero">
+      <data key="d0">theorem</data>
+      <data key="d1">demo.lean</data>
+      <data key="d2">15</data>
+      <data key="d3">theorem Nat.add_zero (n : Nat) : Nat.add n Nat.zero = n</data>
+    </node>
+    <node id="Nat.zero_add">
+      <data key="d0">theorem</data>
+      <data key="d1">demo.lean</data>
+      <data key="d2">20</data>
+      <data key="d3">theorem Nat.zero_add (n : Nat) : Nat.add Nat.zero n = n</data>
+    </node>
+    <node id="Nat.add_comm">
+      <data key="d0">theorem</data>
+      <data key="d1">demo.lean</data>
+      <data key="d2">25</data>
+      <data key="d3">theorem Nat.add_comm (n m : Nat) : Nat.add n m = Nat.add m n</data>
+    </node>
+    <node id="Nat.add_assoc">
+      <data key="d0">theorem</data>
+      <data key="d1">demo.lean</data>
+      <data key="d2">30</data>
+      <data key="d3">theorem Nat.add_assoc (a b c : Nat)</data>
+    </node>
+    <node id="Nat.add_group_like">
+      <data key="d0">theorem</data>
+      <data key="d1">demo.lean</data>
+      <data key="d2">35</data>
+      <data key="d3">theorem Nat.add_group_like</data>
+    </node>
+    <edge source="Nat" target="Nat.zero" />
+    <edge source="Nat" target="Nat.succ" />
+    <edge source="Nat" target="Nat.add" />
+    <edge source="Nat" target="Nat.add_zero" />
+    <edge source="Nat" target="Nat.zero_add" />
+    <edge source="Nat" target="Nat.add_comm" />
+    <edge source="Nat" target="Nat.add_assoc" />
+    <edge source="Nat" target="Nat.add_group_like" />
+    <edge source="Nat.zero" target="Nat.add" />
+    <edge source="Nat.zero" target="Nat.add_zero" />
+    <edge source="Nat.zero" target="Nat.zero_add" />
+    <edge source="Nat.succ" target="Nat.add" />
+    <edge source="Nat.add" target="Nat.add_zero" />
+    <edge source="Nat.add" target="Nat.zero_add" />
+    <edge source="Nat.add" target="Nat.add_comm" />
+    <edge source="Nat.add" target="Nat.add_assoc" />
+    <edge source="Nat.add" target="Nat.add_group_like" />
+    <edge source="Nat.add_zero" target="Nat.add_comm" />
+    <edge source="Nat.zero_add" target="Nat.add_comm" />
+    <edge source="Nat.add_comm" target="Nat.add_group_like" />
+    <edge source="Nat.add_assoc" target="Nat.add_group_like" />
+  </graph>
+</graphml>
